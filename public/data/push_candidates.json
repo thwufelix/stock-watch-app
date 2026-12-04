@@ -1,60 +1,10 @@
 [
   {
-    "code": "2317",
-    "name": "鴻海",
-    "lastClose": 224,
-    "lastDate": "2026-12-03",
-    "changePct": -1.54,
-    "riskTier": "high",
-    "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
-    "trend": "down",
-    "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
-    "segment": {
-      "chainId": "ai_server",
-      "chainName": "AI伺服器供應鏈（延伸範例）",
-      "segmentId": "assembly",
-      "segmentName": "系統組裝／ODM"
-    },
-    "news": [
-      {
-        "title": "駭客勒贖5億！鴻海證實「資訊系統遭攻擊」 晚間重訊回應 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNUXQxZ3l5LUF1Q2sxRXJpaDVXVWJWaF9nZHlqbzB1Ym1wanFaWjU1S2lTQk1kcTZrYWRSMGoyM3JmRE00alUwekdObS1hYkxSeDZlc0lJaEJGaHFndzlscUxpZmdwazlScEo5bE10MWhHSlNrTGZYSnRxVGNyeXBCWGZNb2t2aW9HLTRmMi1abHBkSUZFMU5OZUVQbV9HVEo4UEtqMjVUZ2MxSkFoQkgweVV3Tko5VmtqSW1UeXlSMmFQRlNfQnZ4U3FQVTlOU3gyTmU3SnQyWkdqLXhTS2RGX0I4bDVENEVLWWNtSTVJRlNLa2M4elJ5TG1BUXYzTWFLVEMtbUdOZ1ZMT1RISzAycHN3cFpkVzdxRGE4M1hjRnpCSGRCM3QwMkFFOHdkSjI1R0FhOFZXREJYbVp3eE9jNGh0SGVxRXUxMkFMUEl4OFJSN2NLZUtnZ3gwZmh3UFNKWFV2dS1MazM?oc=5",
-        "publishedAt": "Wed, 02 Dec 2026 13:19:37 GMT",
-        "source": null
-      },
-      {
-        "title": "台股跳水跌22點！「股后」重返8千後急殺逾6% 鴻海小跌0.22%、世芯、台達電齊挫3% - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTW1PYmRyenRneUtTTGVHTTdSZzhRdllIb3ZhN0pZeUFuZGlsSzJneldwazcwR25ZdzJFaFJpSUk4VHV4NHotUW1kUHNaZVBoMjgzRFBuZk8zWk5zUWx0LTFHUzBMZHN0bktuZFhLay15aHhYTDVfeWZTbHJZaVAtRmE2V0dhcU1Ua0xaSHJyWDZsVFBVWkJ0MVhRMkhQX1huWnpWMTR1MWE0R01GWFJheHdEbkFqRTF6dHFvVklKeWgxRU9Gd1pxck1zeEk2WHZrRFJ0a3JEbXpuNDl1dFV6UTFVRFRIY05odHB6ZTlNQmJrNmVfeGZtMVdOd3dhVzJSNkFkX1N5UGgwLWlXbndXd241S0lXQnZBN0ZmSVhoODdXOS1lTjczZzNxYU9CSFM1aVBpcG05cUZfcmM5cXM1Vmk4a1pQV1pMNFpLU2hB?oc=5",
-        "publishedAt": "Wed, 02 Dec 2026 03:07:50 GMT",
-        "source": null
-      },
-      {
-        "title": "買哪檔股票最後悔？網友點名中鋼、鴻海 有人一套就是10年 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xU1VnTmdWMU9uVHJKXzJPQVluZ21IaWEwZkU4YTNNS3hZbEdQZWtVYTV5NFlyQlZUSTZ4bXRtNm5wQVczTEhCRVRNaGxlUFZWM2RYM0pBRWc4cEZndlYw0gFkQVVfeXFMTVNJczNUSHFXRzZ0MmpFaEFVZllLZ2lKaFBOeFZrdG9YWElJUnNsaUlwWG1razFjQWFjbG1weFZYVzBSU19TclZGcDkxYVV6eXctc204bWREYUh2dWlfNVlncGN1Vg?oc=5",
-        "publishedAt": "Sun, 11 Oct 2026 07:00:00 GMT",
-        "source": null
-      },
-      {
-        "title": "不敗教主-陳重銘. . 鴻海股價委屈了嗎？從6月高點314元下來，兩個月跌掉了20%。 看看別的AI股都漲翻天了，鴻海股東心酸啊⋯⋯ 8月營收繳出漂亮的成績單，後面的哀鳳18，會是鴻海的大補丸嗎？ - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxQRXR3LUltUjNlS0UzWUJKbWs2SWUtVC1LU0REZEhmQVc1cFpoT0ZUT2dsOUVZMjB4ZXVBZ0ptUVQ1azgwWUhnbnRudFhqV0N4OG5SUUVGV2pQZnBva2tRR2NjeVY4OGl4N3NHSHJlR3ZyeTNubkhyajZBVXpkT2NGUWpIX0pUVDBaNFVTLTBIc1VaNFVmblJGV2lBZXM3VWMxQktneFZ5bGhvMWh4bkcxcXptZXI0OV9XYUdMU0FTMndqQ1N1eGZrTGlSaHdnSTlBUDNPazMzVUM5RndnUDd1aWEwMTJRVjBVYWlvYlpCZFc1alFsVVhvMVpVRHhPQXpBTXdRdnFMZURpdHU3a29UUUVYSEZRRkplQ25ObHk2RURlYXBwWjNqTkFoSUdyM09yYUJkcDFlUUFmZ1FsOW5UX2tfd05WZlotZHpfeFpjLUhId3pqLXVqZWJCRWM1OGxobXJOMjI5N2F6eXQyc0dlaTRLOVBiNkJiU1VlSkczT056WkpkWkZObmd1WFFPQU9haUtmc052WWc3VVVmbElaOTJoOF9UNWNjQ2l6QUl2QXZMNW05S0VKMVc2REdQWU9VNExma29LZ3BMSWtGVjJpZnNCRDdWR28xZk9KYTVRZnA2aW81YlRIbUdIRlRzY0lyYXZBMXlKb1hwalpnd1BHeVNPR2RGZXlKSFozUVZsY184aV9ENzVuYVRTRVlaQnhmZDRqX3dqM0dkSXlmeHo1TlplY3FBajNSTjk2TVZIYWVGLXY4dGZ3cnNGb2hXc2E1dk9LaTZMdjJTdWY4cnJKN2htMEhfN29TWUxHUlBCMTl5VnZXbFh4NG5mVVkzNUk0SlQxVVkwTUt5QUNiQ3lOTHVjaDVhdFdjXzl6Y1Y3NmxIempNUE1lOWlZV0ltbmF1WlBBQ21BWnd4blZpaDVsdG1nTzRwRHlXQ3VZckhsSkRMTFBjVGVDUVV4RlRFU1hfSEduOEhkR0hnR0JDOU5VNTFhNVVXSm5CT1R1M2IzMWVZN0VwVGZwalplYTJfV05Jc21CenBvUHZlYlNwbmQ5MXBWT2VGdFRHVmloVWlYQU1GWjBPb2l2bFNtNnp2LTBXWlFkNmJ4Zk0taUVFLU93Wk9hR3FoTFlyZmV2Z01FU0tvREZaS3JlTFJBT2xqUUtPb3c?oc=5",
-        "publishedAt": "Sun, 06 Sep 2026 07:00:00 GMT",
-        "source": null
-      }
-    ],
-    "attentionScore": 8,
-    "attentionReasons": [
-      "風險燈號偏高",
-      "走勢轉弱",
-      "近期有 2 則相關新聞",
-      "新聞含重大字眼，建議留意"
-    ]
-  },
-  {
     "code": "2881",
     "name": "富邦金",
-    "lastClose": 138,
-    "lastDate": "2026-12-03",
-    "changePct": -2.13,
+    "lastClose": 136,
+    "lastDate": "2026-12-04",
+    "changePct": -1.45,
     "riskTier": "high",
     "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
     "trend": "down",
@@ -62,27 +12,27 @@
     "segment": null,
     "news": [
       {
-        "title": "富邦金法說會／富邦人壽投資大豐收 前三季台股年化報酬率達53.56% - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rbVlVTU4zX19zeFFsdWdQS2FuWlRyMzFfNWV5b2pxa2E1WlhUeGVNQndCbFRPYkZFMm10XzdBckZoeFlxZUNlWE80b29qdGpjSkxTMFUyOVcxZ9IBX0FVX3lxTE9jQkd6Z0hDVkJOSV80WW9tWDBFREl5eHZvd0dwa19fWm95dG5oRHZvSGN2T0ZqZmZrR0dld29FbE92OEM5V21GRFZfVm9aTk5NUENZNWNqSGVVcTFHaTlz?oc=5",
-        "publishedAt": "Wed, 02 Dec 2026 06:58:39 GMT",
+        "title": "富邦金（2881）2027 年配息看什麼？富邦人壽上繳是關鍵 - 口袋證券",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IUUw3UGJvdC1sZ1RWWk9CZU1NdGVocm1GZnZyRDdEME1nUzN3alNpSFUybkNEUEZ4eEdILWtrSEhpWGZ3dTdXRXdWS0Y4V0x4UElvWDRLS3VrMWZFSnNwS09IbjRsQQ?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 03:25:25 GMT",
         "source": null
       },
       {
-        "title": "杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」 - 今周刊",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3Z4VDZRNDZQalVsM1FUUDNTV0RReTRBcjlaRVJZaXZnRnk2U05WcWhvQXBUdHMwRnI2cFVfYlpCMFJsWkpXUDlKb0ZVY3FKcGZmeEdlM1lyTkp5aThVeDVwZ05fdGoyVVN0VkJMUU1HaU14WmlDS2x4alNUcDlWbw?oc=5",
-        "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "title": "股市漲、OCI 股票資本利得豐厚 法人估富邦金殖利率逾5% - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aDhPYlV4Z0lhR2ZWcml3ZmRnR0lEcWlSeVhUcWFCaEdhd1ZtZkhzUWJ2amxsemRWdDlPV0tyUU01VkFYV2tSQzBoaFd0OHhHMExzb0JSb1EwUdIBX0FVX3lxTE1lSm1NczFWY2V0bTVBZDFid1FoZGcxTDB0eHRXazZneUtPNER0TUdBTGtlMUNoS2FzMUZuWWJrZk1uUlJSUWRrcW9oYVlVSzdubUZYS3ZtM0JnVkU1UGZF?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 05:17:24 GMT",
         "source": null
       },
       {
-        "title": "〈富邦金法說〉總資產突破14兆元大關 韓蔚廷：股利政策不變 配發率4至5成 - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92WlVxMG5lZmdXQ3d2eHUzQnF5UlB3anZaWXVjc1paODBnYlNTMS1SdTFCTUVwSnZRdVVIRzhDdXExNzN1bmNWZ3ExYVk2QzU2TXViOURybHNVVVNQNG1rVzAtUmo?oc=5",
-        "publishedAt": "Wed, 02 Dec 2026 10:49:28 GMT",
+        "title": "【即時新聞】富邦金前三季獲利飆增40%！OCI資本利得豐厚，法人估殖利率逾5% - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmRQUEdzOXgzbmoyM2Y3cTc1UTJDQk9CZGRWR2o3OUw3STh6bWEyTDd2c1FBOWZuWkVVc3N3UlhFNVI4Q2ZVTmJXc2tqTDdRcnotcGwtMXVjUjBVelphQlJNUF9WMWgtQ2lPR2RDQl92RUY1R3hIVG5KOWhNWGpMSktkUl9vTWJxWjJrU25oVEo?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 07:56:19 GMT",
         "source": null
       },
       {
-        "title": "富邦金法說會／富邦人壽投資大豐收 前三季台股年化報酬率達53.56% - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XT0llcmR6dmZibVBKTDkwRWVqSDQ3cVFtZWxyQzdFV0JKZlFKTjZRV3RVYTZGS2lQd2MzZXlnQWJpNGI0ZjJfVV9yNExCSFMz0gFWQVVfeXFMUE1qVnRJUWJmNFV4TktjMFJBYmlfSDloSGtXQldaaC1DbkwyOHluWTNzczI1bWFUanozajBwazlaaEt5Y1Ffb1FzQVg3THlLZ2xTYjR1dEE?oc=5",
-        "publishedAt": "Wed, 02 Dec 2026 06:58:36 GMT",
+        "title": "富邦金法說》人壽操盤績效破表，前3季台股報酬近54%！金控股利發放會創高？總座給答案| 今周刊 - LINE TODAY",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zbkJtNzd3TEo0Qjc3bzlTSG1ERUplenhUSko4akdlR0xYc09lbDV5R1g0MDRQM0Z2b253SEpCY1RlbGs0QTN5NEdVTEJmbzhCd2FIN0Fn?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 06:10:26 GMT",
         "source": null
       }
     ],
@@ -90,57 +40,98 @@
     "attentionReasons": [
       "風險燈號偏高",
       "走勢轉弱",
-      "近期有 3 則相關新聞",
+      "近期有 4 則相關新聞",
       "新聞含重大字眼，建議留意"
     ]
   },
   {
-    "code": "3034",
-    "name": "聯詠",
-    "lastClose": 454.5,
-    "lastDate": "2026-12-03",
-    "changePct": -0.44,
+    "code": "2882",
+    "name": "國泰金",
+    "lastClose": 100.5,
+    "lastDate": "2026-12-04",
+    "changePct": -1.47,
     "riskTier": "high",
     "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
     "trend": "down",
     "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
-    "segment": {
-      "chainId": "semiconductor",
-      "chainName": "半導體產業鏈",
-      "segmentId": "ic_design",
-      "segmentName": "IC設計"
-    },
+    "segment": null,
     "news": [
       {
-        "title": "聯詠(3034) 個股概覽 | 個股 - 股市 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JT2RtTnlRcDh4RUtkRjM2WkJ4aGZidVFNSzFsdDkxekNPUWhwSG0wWE1nMXNLZGtGVUxKMV9OdS12cG1tMTEwYnUxR18yamw5YmpN?oc=5",
-        "publishedAt": "Wed, 02 Dec 2026 05:59:29 GMT",
+        "title": "金控總座看2027年 3／看好AI卻先減碼股票！國泰人壽9、10月大降持股 四大金控揭明年投資布局 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5odTRfdUlfbDB1eWxVdWJ0TEIxdlFfdEZCenJwenN6Z01QSHJKTHU1aXNFb0tBNXVjcVJOMFV1R0hSX3NMbV9jYjJCcEUtYlFHYWR5SGN5Q014TERq0gFiQVVfeXFMTXNBWjFmOUFZeWRFNVV0M28tbC05Q1NTQl9RZTJwR0U5XzVxUGRUMlV4NWdlSmFVMUR3UzNvVkpIZ1ZTWDlCOGd3eE15OU1WeXhUelowR09UVXNpRTlGZjlkd1E?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 14:13:54 GMT",
         "source": null
       },
       {
-        "title": "聯詠發行3千張員工限制性股票，市值破16億元「免費送」 - 鏈新聞 ABMedia",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9RM1hzNzBjNVRyNE85UWVfd3hkT25HWlJTSXZrbEw1UExHcGtBenZQOTAwUlBERWJIeFNqanpzY1RxQWlE?oc=5",
-        "publishedAt": "Fri, 25 Sep 2026 07:00:00 GMT",
+        "title": "焦點股／富邦金法說後走跌國泰金陷百元保衛戰、外資9天掃進近14萬張| 金融 - 非凡新聞台",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBucXVrR3NsbVVuZUdzRWN1a2lmV1lMbmU5cklVcVBic2x0dVQ5am9UbzM5a09XaU5fX1VjemN0c1ItN3VpZVdlMHdya1R5TC11cTV3TGxqUFBfSFpyd3RN?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 03:56:41 GMT",
         "source": null
       },
       {
-        "title": "聯詠Q3大賺近1個股本 Q4進入季節性修正 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10Zld6LTM5NnRPeEtKSGdDalpRblE5T2prb3lMZFdkakd4eFhMb2cwTktxZTdHQllLY29NV0pzZkowWFlCcTNlaWlUaWZZS2hJT3ViOGlFbDg5UERrZk1R0gFkQVVfeXFMTzBwMkdISVNWOTZCVGgxdHNfMXF1ZUJtbVFXOUh0OE1pYlhkTzk5MG1XS3NBNnF0UDhGUy1xMlBZa0NISWVQWUhfNVZ5OXJlZFVNOVhrN2RHdzlHcVdDeDJuYjBKUQ?oc=5",
-        "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "title": "2882 國泰金- 外資加碼台股363億元！7金控不同調 進出前十大個股一次看- 股市爆料同學會 - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16ZDEzNFlmYXlqN2ZrYU1GYy1kLUxnTmNQcjBsOE13akJYWGx2UjZSQV9OU3dISlFBODZQZEZOdUVhcHljWGVOd2VXMU13MHJSVWVlRDJCd08?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 10:41:03 GMT",
         "source": null
       },
       {
-        "title": "聯詠Q3營收拚季增近9% 手機備貨、邊緣AI晶片需求強 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSTE0R2dVSnFjbUVQTEt4NzBmSmg4eUNCWFBrRC1DOVBfclQ4OWpoclhaSDg1aV9ZTXdpek9BSndOd2RyQVBGX21QZW9yYlJQX2lxbXRuRDBkMUN0eGM5dGhsZzZPdGtINGFXNjlfaGpSOWhqMVI3U3FfUGF2Q2NLZ0wwZUEzSzluM1c3eG40aDlCRGFGSEhDelFBUHNITlFLQlRWLVp3UWZDdGtXdWd3LWRjbG9NdHZiVnM0eG1fcFpoa3BUYXJIbnZrcFVOa1ZISnViYnYzN2d0cFVMSVVVclpLSi00X19xeV9yN0xZQ19aSXQ2azh5TWNLcWVYNzhLbHZ0aHpYajFOVVdHZ1E4R1REYy1ZQldqY19vV1BZTUh6QUE1TFBRZGpNb2NfTFFUdmpBNUcxd09jTjZ6VTJ1RzBrdEhrSmI2?oc=5",
-        "publishedAt": "Thu, 06 Aug 2026 07:00:00 GMT",
+        "title": "國泰金(2882)前10月獲利創高，明年股利能配多少？-Momentum 動能沈沈 - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWVBSYm9nei1qa3puLTljQnRrRGR1M0hBWWhjbWRLRWV2eDM5VktGOHlzbWRKS0NXLWhSTlI3TEZ5eXNDMXRMZWtSbWxEdU5PcTRyb1dFVTcydloxTGRIX3lWM2YxbHhsRVlMRjUzcWg5UzRiZWh0UUFiOUpvbEU3V1Qwbw?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 04:55:02 GMT",
         "source": null
       }
     ],
-    "attentionScore": 6,
+    "attentionScore": 8,
     "attentionReasons": [
       "風險燈號偏高",
       "走勢轉弱",
-      "近期有 1 則相關新聞"
+      "近期有 4 則相關新聞",
+      "新聞含重大字眼，建議留意"
+    ]
+  },
+  {
+    "code": "2891",
+    "name": "中信金",
+    "lastClose": 65.2,
+    "lastDate": "2026-12-04",
+    "changePct": -1.95,
+    "riskTier": "high",
+    "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
+    "trend": "down",
+    "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
+    "segment": null,
+    "news": [
+      {
+        "title": "中信金法說》57萬股東關心股利 總座高麗雪：配發率上看65% 法人估破5元 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNaWtjMmNnQjRFT3B5T2NLbnBBbEQ5QVJsTW5MSGRzc2VsNURJdmFuVVlxbnJiUHd0OEcxYzBqTDI1RVhYckRrSGRTT200YUVmdjZkbm1fd2tycDRjVkUxdHRsWXVKaTVzcDZBTVYtS01yZ2VKRDl1MnFJQUduNVBqWWZfMmZVWXFvU2wwQUkxdWtfVTdZRWh1U3ktVXN4NXgzN0kyV0p0Ql9Oa3BrYm9qZjY5QVdsYXdrSnN2X2pfbXB3bERlZXZreFRLYmh4cm5qWHFCZ05mYUd4OE1qQWpuQVdIeWZpZERiZ25jRWVzR0tMdUkxWTNrSTlXalBkN01QeF9zOGVXM0lxVTNMVXBBLTFHaVBUd2tVNEtqVk8yTnhMbUJSSXpTRENFNnlFMXkwa2NKc3VObEVMYUd5Y1NUNUdqUGpHRm9lalZSbWdzSFdId0NrYk5aNnlmc0R1ek1UV1ZvcGE3MEcxNGtTQkVEcW4yUkZtWG5JOWZaRndHTGVUeERqa3pTeFRReEw3QzNXeDZPb0xhT2QwY3hBdFRmb3lMcHBfNGd0UHJ1V1FHaURUZ081UWMwMlAzaTlWM2Zl?oc=5",
+        "publishedAt": "Mon, 30 Nov 2026 08:38:35 GMT",
+        "source": null
+      },
+      {
+        "title": "中信金明年股息有機會超越今年 配發率上看65% 法人估逾 5 元 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16SHY4SEZ1eXhWd0h2dXI0eTZCdGYxWGdlODVndU5LMTJ5RHRjX3hhOG1vV2hhQ1JzbnRkbHFldE1QUlZzeWl4NERFVGJSTXBONUVDb3pidUd2QdIBX0FVX3lxTE05Qmt5Q3N4Z1RuV3d5SDV3S1lxUWxVTElyVXEyaE52WndDSnBZVVhaUjFlWlM5b056WlVNaVFLeGlRMzc0bWY2OWU0ak9hZTFyZkVwR3RCOWtSR21sX0dv?oc=5",
+        "publishedAt": "Mon, 30 Nov 2026 18:22:54 GMT",
+        "source": null
+      },
+      {
+        "title": "中信金 2891 2026Q3 法說會重點：前三季EPS 3.18元！配發率能破65%？ - StockFeel 股感",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWhNcUpteGhmMENVMU5pRi1ibDRndmNQZGZmZFZtSE15c2txTllsNlJlY2gwckd4bGw2eG5XdUc3SUNVbnpBbnp6cHA2YUNOYXpSNEs1a0N4NTVPSXc5S2VEQS13Vk5oeDRFRWNUVHJxZ2o0Rm05Wnc2VjJhc0RpQXhQX0hXYlJDcVhMSFFxa3doc256dDBLMzFYblc4UQ?oc=5",
+        "publishedAt": "Thu, 03 Dec 2026 01:48:16 GMT",
+        "source": null
+      },
+      {
+        "title": "富邦證券剛剛發布了一份中信金(2891)的券商報告，目標價為81.00，多空評等為看多 - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16MFBkZ01sS3M1QXk4Z1lUVl9ZWWVWNFRnQ2FSaU9Vd3Ztb3JHcWtlbWNVS1JyTFVuQkphcjhRbWZhbjJFZ3RHcGN0VmVZNmNaanE2MkhPQVU?oc=5",
+        "publishedAt": "Mon, 30 Nov 2026 10:49:48 GMT",
+        "source": null
+      }
+    ],
+    "attentionScore": 8,
+    "attentionReasons": [
+      "風險燈號偏高",
+      "走勢轉弱",
+      "近期有 1 則相關新聞",
+      "新聞含重大字眼，建議留意"
     ]
   }
 ]
