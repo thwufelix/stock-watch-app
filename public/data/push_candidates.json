@@ -1,71 +1,137 @@
 [
   {
-    "code": "2303",
-    "name": "聯電",
-    "lastClose": 86.5,
-    "lastDate": "2026-12-10",
-    "changePct": -2.7,
-    "riskTier": "high",
-    "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
-    "trend": "down",
-    "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
-    "segment": {
-      "chainId": "semiconductor",
-      "chainName": "半導體產業鏈",
-      "segmentId": "foundry",
-      "segmentName": "晶圓代工"
-    },
-    "news": [],
-    "attentionScore": 5,
-    "attentionReasons": [
-      "風險燈號偏高",
-      "走勢轉弱"
-    ]
-  },
-  {
-    "code": "3711",
-    "name": "日月光投控",
-    "lastClose": 527,
-    "lastDate": "2026-12-10",
-    "changePct": -2.04,
+    "code": "2345",
+    "name": "智邦",
+    "lastClose": 1685,
+    "lastDate": "2026-12-11",
+    "changePct": 1.51,
     "riskTier": "high",
     "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
     "trend": "up",
     "trendReason": "短期股價站上中期均線之上，走勢動能偏多，但仍可能受大盤或消息面影響反轉。",
-    "segment": {
-      "chainId": "semiconductor",
-      "chainName": "半導體產業鏈",
-      "segmentId": "osat",
-      "segmentName": "封裝測試 (OSAT)"
-    },
-    "news": [],
-    "attentionScore": 5,
+    "segment": null,
+    "news": [
+      {
+        "title": "智邦(2345) 個股概覽 | 個股 - 股市 - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WR0tpaHR2SktERndtbld5dGYtei1mRDEwMFk3UFRfTG1DZERZMG5ScEdMblFGQWV4UXBRUjVtNjRhS3Z2Y3FLT21yWGhrT1dmbk9V?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 13:09:40 GMT",
+        "source": null
+      },
+      {
+        "title": "今日漲停股｜資安網通PCB搶鏡，智邦、健鼎、美時亮燈 1209｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNVUhtQkNtcVFBVDRaUWhacU9kOVA3YWxUZUFOdGhGTGtGMjI1LW1DTW1NUWdJc3oyd0kySk9ObUloMUNHUkxGOEtsYlJJWHlvVWoybDB2U2hWQ0RUaXcybnJZb1pLd3pRc1E5LUhPNW00eVZrSkE4Q0NRNnRQUzhuX2Z1OWY4WmNibDFJTURpdGpxLWE5eTB3Y2ozcjdoS2o3MlZpWnBHMTFReDdnOS1oUEVUUmVRUDlqQVlPLTZKTTVvRHdmZGdnX3JPUVJCVTJKVXJpRWlqaXBDUF8zNDhhVjVRZGdvTXNfcXc5U3o0d3RNNkpnb3A4WFRSdGRoM1BNVThPb3E2OEVSa2VtbjZXMHhWc0ZGVXpEbXZwNUxQek81RHZ5czBFRGJSdUNLMHd5bk9ZMXJJY1R1dnJNbWdJOWd6Y0IzZXI5OTFORHF4WVczcXpmN3JWbnVPUDY1c1ByMVMzUjd2blRKYV9JLUZ3aG1IemxfUQ?oc=5",
+        "publishedAt": "Wed, 09 Dec 2026 07:02:19 GMT",
+        "source": null
+      },
+      {
+        "title": "思科逆勢狂飆23％、AI營收上修至90億美元！智邦、台光電等23檔台股迎高速傳輸大商機 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPbHFYZWlwc3FTeTM5M01PdjU0LXZNMkJvemtOY2l2eXU1MDJHdFFZN0g5STB4Qkk3NVVjU2FhNUMyanBvZ1h4TFpDVEpwZVJ1bGROVExaMkdkRGRQWUZCTnQyME5XNldZYTl3V1VmMDZ2d09sVEg3LUxEdnlRZnRtSHFjTXlKYXViZHdyUS1mLVMyeVhOSjhQOVltdjB5QXVrZ1c1LXVVa0FWYnRXR2gzQm1XNUhoZ3FqWWlyaFFzWEZEcms2cW9pdEx5UWt5Q3FYN3ZyNHRxUEJycnJUUUpyLXFDNXFDdkNtS1AxcEt6am9VM3NzZWNCS0hzbk9FQUotUENOaUlVbHdkTjdiVjVCVzZpdGp0dy1ocW9ZYTRzbjUyQjVtSzM3WHE4UHJTaENFZHpxWTd0OGZmQ0tldC1BS29LU01GdGJIbDNWcjFoOE8tbE1VSUFaY2E2cjJ3TTIzOUt3OG9qRjdoM2REWW9XT1JZUFdxZVJiV2YzZV91UllFdURsXy1EcjdVbzhhQ3VWM1ltRmFtaTV5N1FOdnlzUGFvOC05SldNNGkyVHlaYXR1SnNmdFFvbGtJdngzZk9sNVQtZnF0Qk1xSGlETUpEWUJ2SE8zeXdVbUVLSGJB?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 01:15:05 GMT",
+        "source": null
+      },
+      {
+        "title": "智邦（2345）做什麼？替雲端大廠設計製造 AI 資料中心網路設備 - 口袋證券",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UMHRRc0lfRDR3ZWoxSXVkc2hiTmFSZUUxOFJnWlZ0X29GV3JfenRBUzI0S0lsOGhhWlZTSUNKSzVIMW9jdmd6RVlkLVZlbDJnRjg3UlB3?oc=5",
+        "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "source": null
+      }
+    ],
+    "attentionScore": 8,
     "attentionReasons": [
       "風險燈號偏高",
-      "走勢轉強"
+      "走勢轉強",
+      "近期有 2 則相關新聞",
+      "新聞含重大字眼，建議留意"
     ]
   },
   {
-    "code": "2379",
-    "name": "瑞昱",
-    "lastClose": 711,
-    "lastDate": "2026-12-10",
-    "changePct": -1.8,
+    "code": "2892",
+    "name": "第一金",
+    "lastClose": 36.25,
+    "lastDate": "2026-12-11",
+    "changePct": 3.42,
     "riskTier": "high",
     "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
     "trend": "down",
     "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
-    "segment": {
-      "chainId": "semiconductor",
-      "chainName": "半導體產業鏈",
-      "segmentId": "ic_design",
-      "segmentName": "IC設計"
-    },
-    "news": [],
-    "attentionScore": 5,
+    "segment": null,
+    "news": [
+      {
+        "title": "第一金 公告本公司暨主要子公司115年11月份自結合併盈餘數 - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VRFd3cDNNSVVBbGh4M0RaZjI5LUJzNGRuUW9ocm9HdXRBUzZwVUNnQVhGaWdnRzE0UlhSZ3NiUl9zMlVmeThXblpWeDlxaUtQV21lMFN5d2o?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 09:30:30 GMT",
+        "source": null
+      },
+      {
+        "title": "搶小資族投資零股商機 第一金證券推出手續費優惠 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tM3FESEJra3lSYndXQmc3RW16TllITTNyT1F5Z0wtX0xmMmlwYWtscGVYaG82anhHUDV2Ql82Z1dPWTEzMGNpVjRjeXp3VVhf0gFWQVVfeXFMTjVTelhmWFZGRU01VGRzQ01DR21OZHNxQU9aZ0YybWwtRkRVUlR3Vl9rRmlrYmIxeUxCeEJOWmx0aU9vdXlYeUhTRnpDdmRFN1ZaUFE4ZHc?oc=5",
+        "publishedAt": "Wed, 09 Dec 2026 04:55:26 GMT",
+        "source": null
+      },
+      {
+        "title": "第一金投顧上修健鼎預估 2026 年 EPS 計算目標價為 700 元 建議買進 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN2liMnBjSVA3YkNJY0hZTzBpbWJCMWdNREFWazFGUlNac3pQLV9nSXZoQW9XSk9WOVdLLTVWNDN4cWtzNkw4VWpiTlIxUFFLMFVNZWNHNXBwcjBqRV9wUWtGSUFUYkxETWR4QXlVYTMyM0JfM2Z4Vjl4NEpQSzFLM1NzLVFNcEZ3dFhSU3BrZFlCTWpIUFdmVng4VjhZTE91UEJfRmtRUnZiR0FFeGFaUWFRSml6TjVpb2VNeWpOR0ZiVEFFa0Zobm45cmcyWVhhVTBXOERlVWMzdmtKQmdibHNSVFp2dzJrU1cybmNR?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 03:08:32 GMT",
+        "source": null
+      },
+      {
+        "title": "【12:51 即時新聞】第一金(2892)小幅整理，外資調節下投信買盤對作 - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDdHdjZuTlgyOHBxbEgzOTAxRVNHOUEtbzNzVDZVdzUzdXVJQXhhTm8wTThmZy1XdWU4dWd1ekJtVl9rR0l2TTN6TXFSRHZxbjR2bHZMaHM2aFlyaVE4bXVSSDk1M0JFU0pTS2w1MC1XLUpDOWtiblBHSE5EaTdtZ1ZnVXR3SmhycnJLTWln?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 04:51:41 GMT",
+        "source": null
+      }
+    ],
+    "attentionScore": 8,
     "attentionReasons": [
       "風險燈號偏高",
-      "走勢轉弱"
+      "走勢轉弱",
+      "近期有 3 則相關新聞",
+      "新聞含重大字眼，建議留意"
+    ]
+  },
+  {
+    "code": "9910",
+    "name": "豐泰",
+    "lastClose": 56.8,
+    "lastDate": "2026-12-11",
+    "changePct": 3.65,
+    "riskTier": "high",
+    "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
+    "trend": "down",
+    "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
+    "segment": null,
+    "news": [
+      {
+        "title": "鉅亨速報 - Factset 最新調查：豐泰(9910-TW)EPS預估下修至3.99元，預估目標價為55元 - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92TTZWTnhXdzBhY25ScUNVbzVuQVp2WEF6MzE4X1gxWnFpMC1YTEpYUkEwRXh2ZldaSU9SOG1Tend2Mm5PTW5jbm1QVWJZS0kxcGpiUFNxNXNZODBKM3RSQ1FpUkg?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 01:37:41 GMT",
+        "source": null
+      },
+      {
+        "title": "豐泰 115年11月營收70.47億、年減1.63% - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05bzRYOWg5ZVFyUWtCYks4VnpUbVphS0o3WldRNmpJWnZzMERjQXVzcTMxc2d6eXVyb0YwMExxeUVLVkE0a3RnVjVqMk5uSS1UZldfalc5YlU?oc=5",
+        "publishedAt": "Tue, 08 Dec 2026 09:19:39 GMT",
+        "source": null
+      },
+      {
+        "title": "豐泰今年營運估低個位數下滑，明年動能續觀察 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNdTRJeFFtRGh6LThTbjRoSDFYVG9kRHQ5SkNodTJ0bFZCN2VkNHh1XzFNdnRYMTdwdWdnT1VuWDdiVWtSeU9rSldZVTB0NDVSVlJOUUEtYnhnQ0NFTE02ZUJiaWJCd05nY1hld1VlaV9tY2pPbUtZa0VoLTM5VUF6Vzl2aUY4Z3FNSzd3TU1YZkluX21WVHFmTFJVdE4wUmdhVWVnbDhESENXZWJsVjZrMWR0YVg5Nmt6Q2pjbHR3RXc3WV9MSG5TdFJTT3BNcW9YYUlIZm5PcmdPWEpqaUtxMnFHVVNxZDhpdk4wckkwODdWZzBaLXo4TFpzODRvdkh2TnpDUUdEWGJMaF9fUXhhWmVnRmgzakhOOWZnX0o2T2hnMmJGeHpVSjQtNXAxWWhYR1dxQUlhWXVtbno4UzQtTVp4anJGOEVtaERwNQ?oc=5",
+        "publishedAt": "Tue, 08 Sep 2026 07:00:00 GMT",
+        "source": null
+      },
+      {
+        "title": "Factset 最新調查：豐泰(9910-TW)EPS預估下修至4.33元，預估目標價為75元｜新聞快訊｜豐雲學堂 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oWHAtZk5WUHBkX2hJREQ0d0s2dG15VmtMNTdUQkJ0dVNPTFFMXzFuQ0VFNUtwWkZUc1ZZcjhibm90YjNVdlVDOC1WSzNSQlI2NldOeU1BRmFoSzAtc2MwOGhreEVrN1ZDeVdrWUM0QTRaaUhRZGc?oc=5",
+        "publishedAt": "Wed, 26 Aug 2026 07:00:00 GMT",
+        "source": null
+      }
+    ],
+    "attentionScore": 8,
+    "attentionReasons": [
+      "風險燈號偏高",
+      "走勢轉弱",
+      "近期有 1 則相關新聞",
+      "新聞含重大字眼，建議留意"
     ]
   }
 ]
