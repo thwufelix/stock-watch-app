@@ -1,38 +1,43 @@
 [
   {
-    "code": "2886",
-    "name": "兆豐金",
-    "lastClose": 46.75,
-    "lastDate": "2026-12-14",
-    "changePct": 0.65,
+    "code": "2303",
+    "name": "聯電",
+    "lastClose": 82.5,
+    "lastDate": "2026-12-16",
+    "changePct": -1.08,
     "riskTier": "high",
     "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
     "trend": "down",
     "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
-    "segment": null,
+    "segment": {
+      "chainId": "semiconductor",
+      "chainName": "半導體產業鏈",
+      "segmentId": "foundry",
+      "segmentName": "晶圓代工"
+    },
     "news": [
       {
-        "title": "近45萬股東關注！兆豐金前11月賺破355億元 EPS 2.4元超越去年全年 - Yahoo股市",
-        "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOd2tFTUxuNTZleVU1ZzlhdVNoeXoybUdhclFKQnltaEtqdEFrQ1NCTTdybV84YV9QTGotREFpSElhdlQxR1RzSF9acFhrZTkyWHd1aXNhRFBTMHZzV1FzbHBnYWZzNzhzcXZLWGgxVW4tRjJtOXlpRWJDSDBORG5ISUd0THRNUU5rNXVZSVloMFduZ0NwUG5PbjBZQUstd0xsdjV4NkhnaVlqLXpRdHBMTGd3RXBTYXNwMkF5QUhLMGJaNlNqc19zTjdOc0NUZGdYam9jekU3dGk0UElPTW1SQVd0eEVZTWk3LUVzOWhLZXcxemhFNzF5T2hiUlNkMWhpYmV1NGhiWk13WnU4VmNOb3J0NjdiaHJQNDVscnZmalRGWGNnRjUwLWt6SnlIMlhlbTZOckVKX0NUTkVadS1xWWU3emVmNXdUSFFFTklHVWpxUy04ajZwQ1o0RjZVTkdNZTVnQ1lOUWlSZXNUS1MwRFkyNE4wS1dySGVrUGxZbzRzUQ?oc=5",
-        "publishedAt": "Fri, 11 Dec 2026 09:07:28 GMT",
+        "title": "聯電（2303）做什麼？累計營收超越去年，股價為何跌破所有均線？成熟製程到矽光子，資本支出與擴產計畫一次掌握 - 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxQZG4zby13aV8tdmp3bHVGNklqQXJaMlBNOFh4eFdLT0xfd05uSERwdmQ1TzRTSmhQYVJhR1hZUzN0ckxaTnFMZ3d0cXVxTFpvS1UzOWVYUkdsMGUwbkZTQThHczdfOS13X2ZDN2lieWFpNDZha1VGOVBrVXRoX2ZNWVgxZ0U1V2U5UEhFX2NMMUd1Nm54TVBhNFBWRGdiUFdSSWdTNjkyRUtPODFSbENmY2JHWVNULWdpT1hGU0pTMWdoV2NOMUtKQ3ZaWU5zdmp6NzVkQldOb05TMEl2NnZVR2c5TTJ4UmQyMWdOTVFMNWV2N19Sb25hSWJWaTljelE1TmZoT25NUWpHVE5LV3pBTVl5MHpiOUJtVkEwRTZBby13d1BBajVCcUhKVlg5WVY4c1c4RmVrNks4VjNGdURMM012M3NVaWFUM3dqamtRZWVIcHF5b2hhTEJSclNUTGxsZlhxa0xaN2dodHRqNDl6RGJrdXFjdV84RzZRRHNlTmFyeDRBYVc0Z2MxV3FhLXdxVmZFZUw1SlFEZHltSk1rdzRNSm54WktZMi1heXg5YzFZcGtlcXA4WnRWSS0yWjVkdVJ4amNvRS1sdDBqeFJTdmxJaEhOR0RkUUp5MVhxb1hJZUZEbTk2cUZQNnItTmFVaHZLX3k2VF9TeXIzcG9kYnhmNm8ycjJfZ2xvZGFtcTRoLVhpcDAxYm5tb0FaNlprbjBqSnZ4YmpmSC1meC1VM3JFcXIzUjlvckVldExiU2dUZHVBdWlfYlNjRXRZeWNCT3hkT3FuR0s5eVMzMzFvT0FUQ0FHbzUwZEw1RFhJRFBzWTVKdXZIX0twU0ljV3JWX1Boak4tS1FHSGtIc3BNUUtoejdud1pHOThn?oc=5",
+        "publishedAt": "Mon, 14 Dec 2026 06:20:38 GMT",
         "source": null
       },
       {
-        "title": "華南金、兆豐金等4金控一度跌停！2大原因：被迫進場「接刀」護盤 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13QzZYOGtQakRSS2Q3T045T1pFNVBMMWx5aUZTdk9IYkFjWlhGS2tNdE5ZU05Ub0Y5ekpWTHV6VXhmTzNvMDVzbGVrRjE2V3lq0gFWQVVfeXFMT0VuTmQ4RWRWN25SZUVWbHNwblZUV2o4WHpVWmg3QUN1cUVTaXJXY05SUTB6ZHNWc1FhTk9TeHkwQnVtZXRSRTRqUFVfSVdGX01rT1Y4ZHc?oc=5",
-        "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "title": "聯電、世界11月營收亮眼仍被盯上！「這檔」目標價連百元都守不住 高盛下修獲利預估 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOeTRhN2JmdzlBOXJqYTg4ZnFfUTFFdk9aT2xpS3NkRzVoUERiVUk4NFpCNm5ZSXp0LVdMM1o3U3VfT296eWRzTUMtMkhHZE5hbW84NkVCZ2NUQ05DVTdQalludG5mMjUzSFhrUHBCdmJSM3QwOVNKWm0zTkNFekFzTDQ2MEZfeDEzMHJzcUpjWmdOa2NjOUk3ZmxTODFPbjFvM05sZ1BSeUNJblVSeFV3Wk9OZ281TnNkbTZJa1ZJS1VRWDR1UG94OWZlQnVfYWZMSFpqZUt5VFBSOV9EZXNOU2J3UGF2SThmQjZuZ1cyc2NGNzhjQXRSSW9qZ0s1MVBod01PUHEyakw4VnhmSW1yYUtJVVV6ZkdMUkF3RGY2Z05ibjJySk1SQkZuQ2hFZXB6MHlsTDE0cEF2X25tU3VKTHFpeDRSUDFER2JEVDg3RUgtZlJuS0ZmeEJHWTNISXB1eUtoRWY0ZmoxQV8yVGV1a2g0MVZmNHlad0VKWkxkdGlETjBHQmtwa3J6ZWQ4OGM1cVBUN2VXemxEeVFyc3pTdmRFeUhuMXRHcklDTlJtd1pDUHZXUTVtbFVmRnoyNVk0WlVNNlBnbzlyc3lBNkt0bV91VHczcGdfZGd2NlQzcjhhZHg1eFZRN1UyQUNNWkU?oc=5",
+        "publishedAt": "Tue, 15 Dec 2026 07:40:22 GMT",
         "source": null
       },
       {
-        "title": "兆豐金:公告本公司暨主要子公司115年11月份自結合併盈餘 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YMkZiam1YU1lzUlY4RXZZMUxsZTVZQ3pZTUpHSzdnY05RNi05TDlPU0dvZk9sOUpDN0EybDVxVVE5TVEySzM1Q0o5LTBxUUk?oc=5",
-        "publishedAt": "Fri, 11 Dec 2026 07:31:40 GMT",
+        "title": "聯電股價腰斬還不是最慘？專家揭「1真實數據」：留下一大批冤魂 | 蔣季容 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aczNWbWNrVGI2bTNLaDNGc1g5Z2tYNEZQMm9Ma3o0MmtUSC1jWl9saDVzS0U3bmNTbDM1ZnVVZ1U1ZFlNV3RMYnUycWhBUQ?oc=5",
+        "publishedAt": "Mon, 14 Dec 2026 09:37:00 GMT",
         "source": null
       },
       {
-        "title": "Factset 最新調查：兆豐金(2886-TW)目標價調升至52.6元，幅度約4.78%｜新聞快訊｜豐雲學堂 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wVU5LeGtEdWlYcmVUempNenNXaERIeDdYMk1kbVJwTmZVUnRMZTdYTGR3Tnp5WExXb1U3cm1yd2ZtVXZIdXgxd0ZsUzM2ZW1LcFppbHpXeXd6cktjOFBrMWtqU0FsU04zR19QTE5JaGxCUlg0cWc?oc=5",
-        "publishedAt": "Sun, 13 Dec 2026 12:10:00 GMT",
+        "title": "2303 聯電 - 【即時新聞】聯電(2303)最新結盟攻矽光子，法人逆勢狂掃破萬張！ - 股市爆料同學會 - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vbnR3QlJ0alFMZ0xxUjZESnQzaElUUDFPSVFuZHdIeEx2Z3I3VXM1aE4wUUxfSXpCT252cy1vQklid3J5WEt4dThoNkFZZ3lGSDdXNWtQN0Y?oc=5",
+        "publishedAt": "Tue, 15 Dec 2026 02:33:31 GMT",
         "source": null
       }
     ],
@@ -40,16 +45,16 @@
     "attentionReasons": [
       "風險燈號偏高",
       "走勢轉弱",
-      "近期有 1 則相關新聞",
+      "近期有 3 則相關新聞",
       "新聞含重大字眼，建議留意"
     ]
   },
   {
     "code": "2884",
     "name": "玉山金",
-    "lastClose": 39.1,
-    "lastDate": "2026-12-14",
-    "changePct": -1.51,
+    "lastClose": 38.25,
+    "lastDate": "2026-12-16",
+    "changePct": -2.17,
     "riskTier": "high",
     "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
     "trend": "down",
@@ -57,27 +62,27 @@
     "segment": null,
     "news": [
       {
+        "title": "62萬股東看過來！玉山金前11月每股賺2.22元續創高 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNNjI4S005QVNYVS02bWdTdjJIcGNGNmkzSVJWZmJTYVA4azJicVdUblhqNnF3anNZcGtiVFlyOEtLenFqd0xkSnpSaUVxd3ZwVml6M19BRFRkSVNveFBRS1pjaXRpTE1iRWFhUE0zZU1XQ3hOeVBkZVRhc01CRHpLdjR0ZkJPUmxhZGk5TzhPQmZ2RmNrQlZmYmJrY1ZqTGtNa0FVQkNsX2xYcXRzLTJ0ZkNMc0c3d3BOci14R0RRT3U2dWtoV3NYVUFYX1FjMWFXRHRFUDdRQmdLWUpMT3FWWjc0WWZtMzlxUjNUQ3dpZFBtLTVVaS1NOGxNbGtVQnpkc0l1dXRiVm53YUEyUkhERDRpaVQ0WTRzMVBxbGoyUHR3YVgtOTdoY0tZY2g2dU9EakpEWm1VX19WM0VEY1lDWlhfVGFMeklN?oc=5",
+        "publishedAt": "Tue, 15 Dec 2026 09:33:08 GMT",
+        "source": null
+      },
+      {
+        "title": "玉山金 115年11月營收49.03億、年減39.43% - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrYUpQOUduVFZtd2pJamktSlRNbnYyZ2FNbUxJWExna3dCYlR0VDVWRVAwbi1oMlJZdE5QQ0pCb0sxaHpSSmZnWEVwRlppOVBMZ1VjYXRrSWE?oc=5",
+        "publishedAt": "Tue, 15 Dec 2026 10:01:41 GMT",
+        "source": null
+      },
+      {
+        "title": "玉山金 2884 2026Q3 法說會重點：前三季EPS 1.99元！併三商效益何時現？ - StockFeel 股感",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc2JCOWhlZzJfdDQzYVBTeHE2N3d2R2ZNdEpxWWhuSHEyNHFIUVNzM3BqUENaeEZXLXJpWDRuLWF1TXg3U1NNMmU1cFpJSWd2WklyMElvc0FmcDVkOHRGaGVDMExBYjVCY1FGN0c5TURQTTItSkVpWl9vLTZxYmItcnF4WFdsTEpEcEpJcVNiR01COTJpX1FqcFIxMkxidw?oc=5",
+        "publishedAt": "Tue, 15 Dec 2026 08:48:33 GMT",
+        "source": null
+      },
+      {
         "title": "玉山金獲利創高，股價為何重挫？4%殖利率與三商壽資本壓力 - 口袋證券",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nZ1VOX0V6S2lsYTl6bmdzeV82dFJ0VWgxbGhFTFVxanFzMnpmV2duY29ZOE5qUjNDbXZYQzRmNGh0TDNfaE9xT25yTHB4M0c4REVnZ2FsTno2ZnNvMFRsOHF2YklDZw?oc=5",
         "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-        "source": null
-      },
-      {
-        "title": "鉅亨速報 - Factset 最新調查：玉山金(2884-TW)目標價調降至44元，幅度約3.3% - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlUWs4MnJxZ2ZENjBiSVlCN21JSmFNVnF3dVRrNXdnOVh4RUF3MDcxSG1KRF93SnZSdGQ4RXdGcm42MmFvM3lERFI2b251ZGpjYncxaEFsdXA4SmFpajd6SDdpY24?oc=5",
-        "publishedAt": "Mon, 14 Dec 2026 01:55:56 GMT",
-        "source": null
-      },
-      {
-        "title": "2884 玉山金- 玉山人壽獲金管會兩項肯定- 股市爆料同學會 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qZWxqdFpueE1zNGNnVkE2VzlmUlhMdDdUNl92cGpaOHNIU19MelBTZWhHQ1cxMGF0anpqLUhOWXdjRl9wcUE4MnBrcUJwejVkakRfQzdCV3M?oc=5",
-        "publishedAt": "Thu, 10 Dec 2026 03:03:44 GMT",
-        "source": null
-      },
-      {
-        "title": "Factset 最新調查：玉山金(2884-TW)目標價調降至45.5元，幅度約3.19%｜新聞快訊｜豐雲學堂 - 永豐金證券",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aSU9SczJ6X1dkQThYWEtVWWNGaVNJM3ZMcmJFQmRoSmFsTWVCLXp5Q2FmanB5WXNXMllfdE1mNmEtM3RPUmtTNVBCSlVPbGdwOVltT2VDbE1lTTNrMi1QX3loVUE3VXJFaU5KS2UwenFiUFNGRmc?oc=5",
-        "publishedAt": "Wed, 09 Dec 2026 18:10:00 GMT",
         "source": null
       }
     ],
@@ -85,53 +90,57 @@
     "attentionReasons": [
       "風險燈號偏高",
       "走勢轉弱",
-      "近期有 1 則相關新聞",
+      "近期有 3 則相關新聞",
       "新聞含重大字眼，建議留意"
     ]
   },
   {
-    "code": "2603",
-    "name": "長榮",
-    "lastClose": 251.5,
-    "lastDate": "2026-12-14",
-    "changePct": -3.08,
+    "code": "2330",
+    "name": "台積電",
+    "lastClose": 2050,
+    "lastDate": "2026-12-16",
+    "changePct": 1.99,
     "riskTier": "high",
     "riskReason": "近期股價波動明顯放大，短線漲跌幅度較大，請留意部位大小。",
-    "trend": "up",
-    "trendReason": "短期股價站上中期均線之上，走勢動能偏多，但仍可能受大盤或消息面影響反轉。",
-    "segment": null,
+    "trend": "down",
+    "trendReason": "短期股價落在中期均線之下，走勢動能偏弱，建議留意是否有進一步利空消息。",
+    "segment": {
+      "chainId": "semiconductor",
+      "chainName": "半導體產業鏈",
+      "segmentId": "foundry",
+      "segmentName": "晶圓代工"
+    },
     "news": [
       {
-        "title": "長榮再爆內線2》長榮海運百億交易惹議 張國華1.2億交保始末 - Yahoo新聞",
-        "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOTmhQUDVBT1JZak94YXZhRDZaUEhRMVZIMmRZUFQ4aGx2UDg3aHpJNW5YYTlRZ09FUHJVRm1hekFhWVUxWU9LdDlJUTZTdHpiZ1ZOekxFRDVqd1Rua1A3bk5EbHlUVjZaN0dlZW1WcmpTVE9TeGh1THd1aVI3bVRKSk9Ka3NrbDUxZ1NyMnlWQVktWlhfcGFnb2Y0eWpSSjA3WERKZTJ4cFdTWXJSRUF4dlJZV2dCSEtHUXhIcllyLWVQOGRqRGVkcC1VY19HZFZoVER4M0xmZkRZTlByOEo1dF9GYm9jMG1XX1BzUVpsSHNWMzY4dUhLbVJneDBoQmZ0MHQ5MU40TmdnR1c2d2pGLUpEUUdnQVNmaGlBSWJzckcxLWE0dEM4cFNWMVctZ3BzN1NPMmxneWlqbmYwSGdWY1FpLXRpblM0SjZYaGhaTjQyaGMyZ1ZSZUF4U1otaG5qRjFRdDJLNUs1ODVPazltaEM3d2puaVQyUUlV?oc=5",
-        "publishedAt": "Mon, 14 Dec 2026 06:43:50 GMT",
+        "title": "台積電營收暴增股價卻暴跌 背後原因藏在輝達訂單裡 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IQlcwVmFZSnktTVowa1lkaEpKeHYzQnVZS2thU1ZYVHd3Y2paQnhiT0NEUlIyUzNPb3c0YXpaV3NZZDdRX1Ntb1QtYnF5WTBIWThnaENKbmQ3eEJGWVZB0gFkQVVfeXFMUEE5aVphM3Q2b2R0Mm5FVm05NjlXNDB3X3ZzQTFoU1Nxd205eHY2LXpyQlhvYzY3cURyRk1feDkwSHVyUHBsbnB4U1hYM3FEV2tOSkc2SG5uOEhMa2ZkNTVVOHJNSQ?oc=5",
+        "publishedAt": "Tue, 15 Dec 2026 06:50:18 GMT",
         "source": null
       },
       {
-        "title": "遭控在長榮鋼財報前狂買逾2萬張、不法獲利近2億 律師告發張國華夫婦涉內線交易 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZTUlxYVVXZ2tnNEtDb1RZMHdzTG9UMG91R242cGtwWUxENHpTYXN2dWlSalZhNE9ZTEplck9PVHROaGhuVFM1YXBHR3k2MkF5MEhmcm9adVJvUTRFN04w0gFkQVVfeXFMTlVDR0FraDNhOGgtR3ZSdVRlX0l0cXhIOFRjQWFBdW05cXBJVU1OTWRfdTZuSlkteWNiTVUzcy1YUjdKalk3V3JoU01tLXVBaFhISG5ja2Y4N0tPNUZxdC1VbmpuWA?oc=5",
-        "publishedAt": "Mon, 14 Dec 2026 07:06:43 GMT",
+        "title": "台股暴跌千點原因曝光！台積電殺破2千元 AI高價股狂瀉 - Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOSXVMd3JweWFLbUxaMmliMDFqLXBwX2wycTRnV1JpSXhGZEVQRDN0N0ZPaDFERVN6OUpqRDNBb3BSV1RLYjVfMjdXR09ZNV92Rm1ycFkwbURoMWUyMXFBU1ROMlVKd2wxQUE5dGFWRi0zdHU2SGpHb3JaUXNRc01YenVEdXZqQ3gxa0xUNDVzZWszQV9ESDdNWTM4S0R6ZTA5clNrUlJsbGJGQUtmZG5aZnFrQ25OMjFxbjRyQTYwQzRiSUN4Z2VETU9OSjZQampwbG42R2pLSGZvR01WbW93V3dkN2ZicDlNXzhXZ3ZsR0d2b3pqQXF6cjZVUTVJazBnVmhMNzdnMlBobzI3bWxBY2xRSWtBeWpQejhMRmFhRjQ5bFBNWmp6WUVabTZSYmhtUnc1dzVjczltTzRmOGpFME1kQ0N1a2FZNGxkejVLbmV2MDg2OXc?oc=5",
+        "publishedAt": "Tue, 15 Dec 2026 06:35:09 GMT",
         "source": null
       },
       {
-        "title": "長榮再爆內線1》內線疑雲延燒長榮鋼 張國華夫妻再遭告發 - 民報",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxZmRiVHhWV0RoVEF1cTdZaGlycGl3NE5zMUNCdDBMM0lIMUhoZjJzQjRUZ3lxT3RzM1ZxUGJQam5MVkc3MERMMHpHVjNueEQxaEUwNTZzRnlCQXI3bTVyX0hraUI?oc=5",
-        "publishedAt": "Mon, 14 Dec 2026 06:30:00 GMT",
+        "title": "台積電（2330）配息時間表｜一年配幾次？最後買進日怎麼看？ - 口袋證券",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ndzh2djV2WGxtZ1IwSzIyZWpjV1hCZlJ2R05GX08xR0NmMEFETDNhbnA3bGN3cnFfdF9NdWZtRnRsM2J3Z1lQTmZENHlvb2FaSHZVWEJR?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
         "source": null
       },
       {
-        "title": "控張國華夫妻大買長榮鋼鐵股票涉內線交易　律師赴北檢提告 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXemVKLXJsSHgyYzVUdnYwNjE0SlUwSm5YVHhhdTlsQW9jWUFRbWk4bmNQWlR2NVV6dVFGNzVhWnRrYTFQYXliZtIBTEFVX3lxTE04MURNc0VxZnFmMzBuRENXaHRZYmRTV19XSUNORWh0VUhrVm9PenMzWGg0ampVOGRGdGVsUFQtQjZnVWpCVXhraHY0LTM?oc=5",
-        "publishedAt": "Mon, 14 Dec 2026 07:20:00 GMT",
+        "title": "【即時新聞】台積電股票最新重挫110元，外資狂砍兩千關卡還能追？ - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWVEVTRqa0c1WHF1OE9EZFVPc19Za2NDc19QY1A5bXRRdW9GcW1kaDMxTm1yMG5XZ3JMYzZqMXNvUWxRYUF2OVoyTGVyYlNIN3NyVXVQM2lxUlhmTEJvdTl5d0VIU1pYUUpFNmJvdEFWTGhjYlVET3ZQRHJ2dHJnV2t5WjhkQTYxWjFWSmZEVzk?oc=5",
+        "publishedAt": "Fri, 11 Dec 2026 02:28:42 GMT",
         "source": null
       }
     ],
-    "attentionScore": 8,
+    "attentionScore": 6,
     "attentionReasons": [
       "風險燈號偏高",
-      "走勢轉強",
-      "近期有 4 則相關新聞",
-      "新聞含重大字眼，建議留意"
+      "走勢轉弱",
+      "近期有 2 則相關新聞"
     ]
   }
 ]
